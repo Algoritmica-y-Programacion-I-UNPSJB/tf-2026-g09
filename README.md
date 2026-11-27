@@ -65,7 +65,7 @@ Proyecto realizado por Estudiantes de la Carrera Analista Programador Universita
 
 **Selección de Dificultad**
 
-![Dificultad](img/image-1 _Dificultad.png)
+![Dificultad](img/image-1_Dificultad.png)
 
   
 #### b) Flota e Ingreso de Barcos:      
@@ -78,7 +78,7 @@ Proyecto realizado por Estudiantes de la Carrera Analista Programador Universita
 
 **Ingreso de Flota**
 
-![Flota](img/image-2 _Flota.png)<br> 
+![Flota](img/image-2_Flota.png)<br> 
 
 
 #### c) Disparos. Ataque a Flota Oponente.
