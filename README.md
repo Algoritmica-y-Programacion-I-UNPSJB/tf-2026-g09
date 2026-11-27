@@ -1,4 +1,3 @@
-# Trabajo Integrador Final 2026 — Grupo 09
 # BATALLA NAVAL
 
 ## INTRODUCCIÓN: 
@@ -31,6 +30,7 @@ Proyecto realizado por Estudiantes de la Carrera Analista Programador Universita
 |Huenú Rosalba Beatriz Margalef Quijada  (@RositaQuijada7)     |game, tablero               |
 |                                                              |                            |
 
+
 <br> 
 
 ## 2) REGLAMENTO y DESARROLLO DEL JUEGO. 
@@ -61,11 +61,11 @@ Proyecto realizado por Estudiantes de la Carrera Analista Programador Universita
 
 **Menú Principal**
 
-![Menú Principal](img/image Menu.png)
+![Menú Principal](img/image_Menu.png)
 
 **Selección de Dificultad**
 
-![Dificultad](img/image-1 Dificultad.png)
+![Dificultad](img/image-1 _Dificultad.png)
 
   
 #### b) Flota e Ingreso de Barcos:      
@@ -78,7 +78,7 @@ Proyecto realizado por Estudiantes de la Carrera Analista Programador Universita
 
 **Ingreso de Flota**
 
-![Flota](img/image-2_Flota.png)<br> 
+![Flota](img/image-2 _Flota.png)<br> 
 
 
 #### c) Disparos. Ataque a Flota Oponente.
@@ -149,7 +149,8 @@ Turno 3: Atacante dispara a Barco (impacto_agua_consecutivo= 0) -> se reinicia e
 
 **Modo Tormenta**
 
-![Mensaje Tormenta](img/image-5_Tormenta1.png)<br> 
+![Mensaje_Tormenta](img/image-5_Tormenta1.png)
+<br> 
 ![Tormenta](img/image-6_Tormenta2.png)<br> 
 
 ## 4) JUGUEMOS UNA PARTIDA / FLUJO GENERAL                           
